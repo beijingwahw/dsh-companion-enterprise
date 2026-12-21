@@ -51,3 +51,6 @@ export function reduceRescue(state: RescueState, signal: FailureSignal): RescueT
 export function isAutomaticTransition(transition: RescueTransition): boolean {
   return transition.action === 'observe' || transition.action === 'throttle' || transition.action === 'isolate'
 }
+
+export * from './mediated-commit.js'
+export * from './trajectory-outcomes.js'
